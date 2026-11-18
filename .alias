@@ -70,5 +70,5 @@ alias ddg="w3m duckduckgo.com"
 alias notes="vi ~/docs/notes"
 
 # docker
-alias dup="~/.script/dockcheck.sh"
-alias dps="~/.script/dps.sh"
+alias dup="~/.scr/dockcheck.sh"
+alias dps="~/.scr/dps.sh"
