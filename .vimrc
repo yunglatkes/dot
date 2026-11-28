@@ -65,7 +65,7 @@ autocmd FileType yaml setlocal ts=2 sts=2 sw=2 expandtab indentkeys-=0# indentke
 
 " Colors
 set termguicolors
-" colorscheme torte 
+colorscheme torte 
 
 "" Relative line numbers
 set number
