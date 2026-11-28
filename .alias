@@ -1,3 +1,4 @@
+## HEADLESS
 # bash
 alias bconf="vim ~/.bashrc"
 alias bup="source ~/.bashrc"
@@ -11,25 +12,25 @@ alias vi="vim"
 alias vconf="vim ~/.vimrc"
 alias vup="source ~/.vimrc"
 
+# tmux
+alias tconf="vim ~/.tmux.conf"
+alias tup="tmux source-file ~/.tmux.conf"
+
 # alias
 alias aconf="vim ~/.alias"
 
 # enviromental variables
 alias econf="vi ~/.env"
 
+# dot files
+alias dot="/usr/bin/git --git-dir=$HOME/.dot --work-tree=$HOME"
+
 # ls
 alias ls="ls --color=auto"
-
-# tmux
-alias tconf="vim ~/.tmux.conf"
-alias tup="tmux source-file ~/.tmux.conf"
 
 # nvim
 alias nv="nvim"
 alias nconf="nvim ~/.config/nvim/init.lua"
-
-# dot files
-alias dot="/usr/bin/git --git-dir=$HOME/.dot --work-tree=$HOME"
 
 # python
 alias pyenv="source ~/code/venv/bin/activate"
@@ -46,20 +47,11 @@ alias pac="sudo pacman"
 alias pet="sudo pacman -S"
 alias pup="sudo pacman -Syu"
 
-# niri
-alias ns="niri-session"
-alias niconf="nvim ~/.config/niri/config.kdl"
+# Docker
+alias dup="~/.scr/dockcheck.sh"
+alias dps="~/.scr/dps.sh"
 
-# noctalia
-alias noconf="nvim ~/.config/noctalia/settings.toml"
-
-# games
-alias solitare="~/source/solVItaire/sol"
-alias tetris="tetro-tui"
-
-# ladybird
-alias ladybird="cd ~/source/ladybird/ && ./Meta/ladybird.py run && cd -"
-
+## TTY
 # ranger
 alias ranger='ranger --choosedir=$HOME/.rangerdir; LASTDIR=`cat $HOME/.rangerdir`; cd "$LASTDIR"'
 
@@ -69,6 +61,20 @@ alias ddg="w3m duckduckgo.com"
 # Notes
 alias notes="vi ~/docs/notes"
 
-# docker
-alias dup="~/.scr/dockcheck.sh"
-alias dps="~/.scr/dps.sh"
+# games
+alias solitare="~/source/solVItaire/sol"
+alias tetris="tetro-tui"
+
+## DESKTOP
+# niri
+alias ns="niri-session"
+alias niconf="nvim ~/.config/niri/config.kdl"
+
+# noctalia
+alias noconf="nvim ~/.config/noctalia/settings.toml"
+
+# brightnessctl
+alias dark="brightnessctl set 1%"
+
+# ladybird
+alias ladybuild="cd ~/source/ladybird/ && ./Meta/ladybird.py run && cd -"
