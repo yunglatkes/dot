@@ -33,6 +33,7 @@ alias nv="nvim"
 alias nconf="nvim ~/.config/nvim/init.lua"
 
 # python
+alias py="python"
 alias pyenv="source ~/code/venv/bin/activate"
 
 # fetch
